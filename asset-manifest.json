@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/goit-react-hw-02-phonebook/static/css/main.a59c730d.css",
-    "main.js": "/goit-react-hw-02-phonebook/static/js/main.681b57f1.js",
+    "main.css": "/goit-react-hw-02-phonebook/static/css/main.cd0fba86.css",
+    "main.js": "/goit-react-hw-02-phonebook/static/js/main.fea17f63.js",
     "index.html": "/goit-react-hw-02-phonebook/index.html",
-    "main.a59c730d.css.map": "/goit-react-hw-02-phonebook/static/css/main.a59c730d.css.map",
-    "main.681b57f1.js.map": "/goit-react-hw-02-phonebook/static/js/main.681b57f1.js.map"
+    "main.cd0fba86.css.map": "/goit-react-hw-02-phonebook/static/css/main.cd0fba86.css.map",
+    "main.fea17f63.js.map": "/goit-react-hw-02-phonebook/static/js/main.fea17f63.js.map"
   },
   "entrypoints": [
-    "static/css/main.a59c730d.css",
-    "static/js/main.681b57f1.js"
+    "static/css/main.cd0fba86.css",
+    "static/js/main.fea17f63.js"
   ]
 }
